@@ -1,5 +1,7 @@
 # FileSure Company Search
 
+[Open the live demo](https://filesure-search-nu.vercel.app/) · No sign-in required
+
 Find a company by its current name, a former name, or its 21-character Corporate Identification Number (CIN). The directory contains **600 fictional companies**, including **90 with former names**, from the FileSure take-home dataset.
 
 Five companies in the sample share the name *Manthan Logistics Private Limited*. Two of them are active in Telangana. Search keeps both records visible so you can compare incorporation dates, paid-up capital and CINs before copying the correct identifier.
